@@ -208,3 +208,14 @@ All project documentation is available in the `docs/` folder:
 
 ---
 
+---
+
+<div align="center">
+
+### Note on Repository
+
+This repository documents client work completed in April 2025.
+The original infrastructure code and configuration lived in the client's private repository.
+This repo was created for portfolio purposes after project completion.
+
+</div>
