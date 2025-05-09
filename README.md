@@ -208,6 +208,3 @@ All project documentation is available in the `docs/` folder:
 
 ---
 
-## Note on Code
-
-Route table configurations, VPC endpoint setup scripts, and security group rules for this project are available upon request. Please reach out via [Upwork](https://www.upwork.com) for access.
